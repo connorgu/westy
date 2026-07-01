@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# CI workflows need a token workflow-scope to push; kept local for now
+.github/workflows/

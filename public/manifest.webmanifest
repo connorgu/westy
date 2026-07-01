@@ -1,0 +1,12 @@
+{
+  "name": "Westy — order for less",
+  "short_name": "Westy",
+  "description": "Compare the total cost of a food order across DoorDash, Uber Eats, Grubhub and Postmates, and order for less.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0c0e",
+  "theme_color": "#ff5436",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
