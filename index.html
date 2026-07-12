@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>Westy — order for less</title>
+    <meta name="theme-color" content="#ff5436" />
+    <meta name="description" content="Compare the total cost of a food order across DoorDash, Uber Eats, Grubhub and Postmates — and order for less." />
+    <link rel="manifest" href="/westy/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/westy/icon.svg" />
+    <link rel="apple-touch-icon" href="/westy/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Browsers pause requestAnimationFrame while a tab is hidden, which would
+      // freeze framer-motion mount transitions at opacity 0. Installed here in
+      // <head> (before any module loads) so framer captures the shimmed version:
+      // while hidden, fall back to setTimeout so animation ticks still fire.
+      (function () {
+        var nativeRAF = window.requestAnimationFrame.bind(window);
+        window.requestAnimationFrame = function (cb) {
+          if (document.hidden) {
+            return window.setTimeout(function () {
+              cb(performance.now());
+            }, 16);
+          }
+          return nativeRAF(cb);
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="/westy/assets/index-D5q0er1V.js"></script>
+    <link rel="stylesheet" crossorigin href="/westy/assets/index-dsc4ktnP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
